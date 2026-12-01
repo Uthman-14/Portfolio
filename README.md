@@ -43,6 +43,12 @@ Here are some of the projects I've worked on, demonstrating my ability to transf
 - Created reports and dashboards to communicate findings.
 - **Tools:** Microsoft Excel.
 
+- 
+<!--Section 2: List 3 - 4 key Projects -->
+## My Projects
+
+*A glimpse of some of the projects I've been working on.*
+
 - ## Market Basket Analysis: The Cable Behind the Phone
 A market basket analysis story: what 185,686 orders revealed about the things customers buy together
  ### Tools: MySQL, SQL window functions and CTEs
