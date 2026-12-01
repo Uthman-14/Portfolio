@@ -65,6 +65,7 @@ That question matters more than ever. Today's businesses face problems that sit 
 - Stock-outs. Running out of a cable that customers always buy with a phone costs the cable sale and sours the phone sale.
 - Generic recommendations. Shoppers now expect "you might also need..." suggestions that are actually useful.
 Market basket analysis answers all of these by turning raw transaction logs into evidence about customer behaviour.
+
 ### 3. Meet the Three Characters
 The analysis rests on three metrics. Think of them as three witnesses, each telling a different part of the story.
 Support: "How common is this?" Support is the share of all orders that contain both items. If 1,011 out of 185,686 orders contain an iPhone and a Lightning cable, the support is about 0.54%. It tells us whether a pairing is common enough to matter.
