@@ -84,18 +84,12 @@ Lift: "Is this real, or just popularity?" Lift is the honest witness. Some items
 |iPhone + Wired Headphones|462|0.25%|
 |Google Phone + Wired Headphones|422|0.23%|
 |iPhone + Apple AirPods|373|0.20%|
+|Vareebadd Phone + USB-C Charging Cable|368|0.20%|
+|Google Phone + Bose SoundSport Headphones|228|0.12%|
 
 
-4. The Discovery: Compatibility Runs the Basket
+### 4. The Discovery: Compatibility Runs the Basket
 When I ran the numbers, the strongest pairings were not random. They followed one rule: compatibility.
-
-
-Vareebadd Phone + USB-C Charging Cable
-368
-0.20%
-Google Phone + Bose SoundSport Headphones
-228
-0.12%
 Three things stand out.
 The phone decides the cable. iPhones travel with Lightning cables. Google and Vareebadd phones travel with USB-C. Customers are not browsing for cables. They are solving a compatibility problem the moment they buy the phone. Confidence for these pairs is [CONF] and lift is [LIFT], which confirms this is a real attachment and not a coincidence of popular products.
 The ecosystem decides the audio. Apple AirPods appear with iPhones, while Bose headphones appear with the Google Phone. Brand loyalty and ecosystem choices show up directly in the baskets.
