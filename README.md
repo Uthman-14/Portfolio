@@ -43,7 +43,11 @@ Here are some of the projects I've worked on, demonstrating my ability to transf
 - Created reports and dashboards to communicate findings.
 - **Tools:** Microsoft Excel.
 
-- 
+<details>
+  <summary>Read more...</summary>
+  
+  Here is the rest of your detailed write-up! Leave a blank line after the <summary> tag if you want to use *Markdown* formatting inside the expanded section.
+</details>
 <!--Section 2: List 3 - 4 key Projects -->
 ## My Projects
 
