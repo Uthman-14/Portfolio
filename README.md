@@ -56,8 +56,6 @@ A market basket analysis story: what 185,686 orders revealed about the things cu
 Picture a customer at the checkout of an electronics store. In their hands is a brand new iPhone. Just before paying, they reach for a Lightning charging cable and add it to the pile. It takes two seconds. The cashier doesn't notice, and neither does the business. But multiply that moment by 185,686 orders and it stops being a habit and becomes a pattern worth money.
 I wanted to know what those patterns were, how strong they were, and what a business could do with them.
 
-Here is a brief summary of the project.
-
 <details>
   <summary>Read more...</summary>
   
