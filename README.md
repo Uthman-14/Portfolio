@@ -60,12 +60,12 @@ I wanted to know what those patterns were, how strong they were, and what a busi
 ### 2. The Question Behind the Analysis
 Every retailer is sitting on a hidden asset: its receipts. Each order is a small story of what people needed at the same moment. Most businesses count what sells. Far fewer ask what sells together.
 That question matters more than ever. Today's businesses face problems that sit right on top of it:
-• Shrinking margins. Selling one more item to a customer who is already buying is far cheaper than finding a new customer.
-• Wasted marketing spend. Promoting products to people who will never want them burns budget.
-• Stock-outs. Running out of a cable that customers always buy with a phone costs the cable sale and sours the phone sale.
-• Generic recommendations. Shoppers now expect "you might also need..." suggestions that are actually useful.
+- Shrinking margins. Selling one more item to a customer who is already buying is far cheaper than finding a new customer.
+- Wasted marketing spend. Promoting products to people who will never want them burns budget.
+- Stock-outs. Running out of a cable that customers always buy with a phone costs the cable sale and sours the phone sale.
+- Generic recommendations. Shoppers now expect "you might also need..." suggestions that are actually useful.
 Market basket analysis answers all of these by turning raw transaction logs into evidence about customer behaviour.
-3. Meet the Three Characters
+### 3. Meet the Three Characters
 The analysis rests on three metrics. Think of them as three witnesses, each telling a different part of the story.
 Support: "How common is this?" Support is the share of all orders that contain both items. If 1,011 out of 185,686 orders contain an iPhone and a Lightning cable, the support is about 0.54%. It tells us whether a pairing is common enough to matter.
 Confidence: "If they buy A, how likely are they to buy B?" Confidence is the probability of buying the second item, given the first. It is directional. "Of iPhone buyers, [X]% also bought a Lightning cable" is a different statement from "Of Lightning cable buyers, [Y]% also bought an iPhone."
