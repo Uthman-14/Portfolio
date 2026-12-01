@@ -45,6 +45,9 @@ Here are some of the projects I've worked on, demonstrating my ability to transf
 
 - Here is a brief summary of the project.
 
+Here is a brief summary of the project.
+
+
 - ### Market Basket Analysis: The Cable Behind the Phone
 A market basket analysis story: what 185,686 orders revealed about the things customers buy together
  ### Tools: MySQL, SQL window functions and CTEs
@@ -53,7 +56,12 @@ A market basket analysis story: what 185,686 orders revealed about the things cu
 Picture a customer at the checkout of an electronics store. In their hands is a brand new iPhone. Just before paying, they reach for a Lightning charging cable and add it to the pile. It takes two seconds. The cashier doesn't notice, and neither does the business. But multiply that moment by 185,686 orders and it stops being a habit and becomes a pattern worth money.
 I wanted to know what those patterns were, how strong they were, and what a business could do with them.
 
-### 2. The Question Behind the Analysis
+Here is a brief summary of the project.
+
+<details>
+  <summary>Read more...</summary>
+  
+ ### 2. The Question Behind the Analysis
 Every retailer is sitting on a hidden asset: its receipts. Each order is a small story of what people needed at the same moment. Most businesses count what sells. Far fewer ask what sells together.
 That question matters more than ever. Today's businesses face problems that sit right on top of it:
 - Shrinking margins. Selling one more item to a customer who is already buying is far cheaper than finding a new customer.
@@ -165,6 +173,9 @@ Number of orders containing a phone
 [ESTIMATE]
 Phone orders x assumed uplift x average cable price
 Order counts (1,011, 997, 462, 422, 373, 368, 228), total orders (185,686) and support percentages are already correct from your original output.
+
+</details>
+
 
 <!-- WHAT DRIVES ME -->
 ## 🎯 MY GOAL
