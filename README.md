@@ -68,30 +68,24 @@ Market basket analysis answers all of these by turning raw transaction logs into
 
 ### 3. Meet the Three Characters
 The analysis rests on three metrics. Think of them as three witnesses, each telling a different part of the story.
-Support: "How common is this?" Support is the share of all orders that contain both items. If 1,011 out of 185,686 orders contain an iPhone and a Lightning cable, the support is about 0.54%. It tells us whether a pairing is common enough to matter.
-Confidence: "If they buy A, how likely are they to buy B?" Confidence is the probability of buying the second item, given the first. It is directional. "Of iPhone buyers, [X]% also bought a Lightning cable" is a different statement from "Of Lightning cable buyers, [Y]% also bought an iPhone."
+1. Support: "How common is this?" Support is the share of all orders that contain both items. If 1,011 out of 185,686 orders contain an iPhone and a Lightning cable, the support is about 0.54%. It tells us whether a pairing is common enough to matter.
+2. Confidence: "If they buy A, how likely are they to buy B?" Confidence is the probability of buying the second item, given the first. It is directional. "Of iPhone buyers, 10.1% also bought a Lightning cable" is a different statement from "Of Lightning cable buyers, 9.54% also bought an iPhone."
 Lift: "Is this real, or just popularity?" Lift is the honest witness. Some items appear in so many baskets that they co-occur with everything by chance. Lift compares the pairing against what chance alone would produce. A lift of 1 means no real relationship. Anything well above 1 means the items are pulled together by something real.
-Without lift, you can mistake popularity for a relationship. Without confidence, you can't act on direction. Without support, you may chase pairings too rare to matter. Together they tell the whole story.
+
+
+| Pair | Order together | Support |
+| :--- | :---: | ---: |
+| iPhone + Lightning Charging Cable | 1,011 | 0.54% |
+| Google Phone + USB-C Charging Cable | 997 | 0.54% |
+|iPhone + Wired Headphones|462|0.25%|
+|Google Phone + Wired Headphones|422|0.23%|
+|iPhone + Apple AirPods|373|0.20%|
+
+
 4. The Discovery: Compatibility Runs the Basket
 When I ran the numbers, the strongest pairings were not random. They followed one rule: compatibility.
-Pair
-Orders together
-Support
-iPhone + Lightning Charging Cable
-1,011
-0.54%
-Google Phone + USB-C Charging Cable
-997
-0.54%
-iPhone + Wired Headphones
-462
-0.25%
-Google Phone + Wired Headphones
-422
-0.23%
-iPhone + Apple AirPods
-373
-0.20%
+
+
 Vareebadd Phone + USB-C Charging Cable
 368
 0.20%
