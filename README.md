@@ -50,7 +50,8 @@ Here is a brief summary of the project.
 
 - ### Market Basket Analysis: The Cable Behind the Phone
 A market basket analysis story: what 185,686 orders revealed about the things customers buy together
- ### Tools: MySQL, SQL window functions and CTEs
+
+### Tools: MySQL, SQL window functions and CTEs
  
 ### 1. The Opening Scene
 Picture a customer at the checkout of an electronics store. In their hands is a brand new iPhone. Just before paying, they reach for a Lightning charging cable and add it to the pile. It takes two seconds. The cashier doesn't notice, and neither does the business. But multiply that moment by 185,686 orders and it stops being a habit and becomes a pattern worth money.
@@ -169,7 +170,9 @@ Order counts (1,011, 997, 462, 422, 373, 368, 228), total orders (185,686) and s
 </details>
 
 
+
 <!-- WHAT DRIVES ME -->
+
 ## 🎯 MY GOAL
 
 My goal is to use data analytics and business intelligence to solve real-world problems, improve business performance, and support data-driven decision-making.
