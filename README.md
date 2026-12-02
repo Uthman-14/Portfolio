@@ -58,7 +58,7 @@ Picture a customer at the checkout of an electronics store. In their hands is a 
 I wanted to know what those patterns were, how strong they were, and what a business could do with them.
 
 <details>
-  <summary>Read more...</summary>
+  <summary>Read more more about my project...</summary>
   
  ### 2. The Question Behind the Analysis
 Every retailer is sitting on a hidden asset: its receipts. Each order is a small story of what people needed at the same moment. Most businesses count what sells. Far fewer ask what sells together.
