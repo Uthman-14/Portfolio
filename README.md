@@ -52,15 +52,15 @@ Here is a brief summary of the project.
 A market basket analysis story: what 185,686 orders revealed about the things customers buy together
 
 ### Tools: MySQL, SQL window functions and CTEs
- 
-### 1. The Opening Scene
-Picture a customer at the checkout of an electronics store. In their hands is a brand new iPhone. Just before paying, they reach for a Lightning charging cable and add it to the pile. It takes two seconds. The cashier doesn't notice, and neither does the business. But multiply that moment by 185,686 orders and it stops being a habit and becomes a pattern worth money.
-I wanted to know what those patterns were, how strong they were, and what a business could do with them.
 
-<details>
+ <details>
   <summary>Read more more about my project...</summary>
   
- ### 2. The Question Behind the Analysis
+- ### 1. The Opening Scene
+Picture a customer at the checkout of an electronics store. In their hands is a brand new iPhone. Just before paying, they reach for a Lightning charging cable and add it to the pile. It takes two seconds. The cashier doesn't notice, and neither does the business. But multiply that moment by 185,686 orders and it stops being a habit and becomes a pattern worth money.
+I wanted to know what those patterns were, how strong they were, and what a business could do with them.
+ 
+- ### 2. The Question Behind the Analysis
 Every retailer is sitting on a hidden asset: its receipts. Each order is a small story of what people needed at the same moment. Most businesses count what sells. Far fewer ask what sells together.
 That question matters more than ever. Today's businesses face problems that sit right on top of it:
 - Shrinking margins. Selling one more item to a customer who is already buying is far cheaper than finding a new customer.
@@ -69,7 +69,7 @@ That question matters more than ever. Today's businesses face problems that sit 
 - Generic recommendations. Shoppers now expect "you might also need..." suggestions that are actually useful.
 Market basket analysis answers all of these by turning raw transaction logs into evidence about customer behaviour.
 
-### 3. Meet the Three Characters
+- ### 3. Meet the Three Characters
 The analysis rests on three metrics. Think of them as three witnesses, each telling a different part of the story.
 1. Support: "How common is this?" Support is the share of all orders that contain both items. If 1,011 out of 185,686 orders contain an iPhone and a Lightning cable, the support is about 0.54%. It tells us whether a pairing is common enough to matter.
 2. Confidence: "If they buy A, how likely are they to buy B?" Confidence is the probability of buying the second item, given the first. It is directional. "Of iPhone buyers, 10.1% also bought a Lightning cable" is a different statement from "Of Lightning cable buyers, 9.54% also bought an iPhone."
@@ -87,7 +87,7 @@ Lift: "Is this real, or just popularity?" Lift is the honest witness. Some items
 |Google Phone + Bose SoundSport Headphones|228|0.12%|
 
 
-### 4. The Discovery: Compatibility Runs the Basket
+- ### The Discovery: Compatibility Runs the Basket
 When I ran the numbers, the strongest pairings were not random. They followed one rule: compatibility.
 Three things stand out.
 The phone decides the cable. iPhones travel with Lightning cables. Google and Vareebadd phones travel with USB-C. Customers are not browsing for cables. They are solving a compatibility problem the moment they buy the phone. Confidence for these pairs is [CONF] and lift is [LIFT], which confirms this is a real attachment and not a coincidence of popular products.
